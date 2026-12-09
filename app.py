@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 # Membaca dataset
-df = pd.read_csv("data/clean_data.csv")
+df = pd.read_csv("clean_data.csv")
 
 # Mengolah informasi wilayah
 df["wilayah"] = df["wilayah"].astype(str).str.strip()
