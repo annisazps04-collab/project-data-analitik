@@ -1,0 +1,553 @@
+wilayah,persentase_kemiskinan,tahun
+ACEH,12.34,2026
+Simeulue,15.12,2026
+Aceh Singkil,16.8,2026
+Aceh Selatan,9.63,2026
+Aceh Tenggara,9.71,2026
+Aceh Timur,11.66,2026
+Aceh Tengah,12.5,2026
+Aceh Barat,15.33,2026
+Aceh Besar,10.92,2026
+Pidie,16.45,2026
+Bireuen,10.41,2026
+Aceh Utara,14.45,2026
+Aceh Barat Daya,12.95,2026
+Gayo Lues,17.03,2026
+Aceh Tamiang,11.19,2026
+Nagan Raya,15.48,2026
+Aceh Jaya,10.16,2026
+Bener Meriah,16.41,2026
+Pidie Jaya,16.45,2026
+Kota Banda Aceh,5.26,2026
+Kota Sabang,12.62,2026
+Kota Langsa,7.9,2026
+Kota Lhokseumawe,8.85,2026
+Kota Subulussalam,13.69,2026
+SUMATERA UTARA,7.1,2026
+Nias,13.59,2026
+Mandailing Natal,7.78,2026
+Tapanuli Selatan,6.19,2026
+Tapanuli Tengah,11.32,2026
+Tapanuli Utara,7.45,2026
+Toba Samosir,7.09,2026
+Labuhan Batu,7.08,2026
+Asahan,7.02,2026
+Simalungun,6.76,2026
+Dairi,6.41,2026
+Karo,6.58,2026
+Deli Serdang,3.12,2026
+Langkat,8.45,2026
+Nias Selatan,15.1,2026
+Humbang Hasundutan,7.61,2026
+Pakpak Bharat,6.13,2026
+Samosir,9.93,2026
+Serdang Bedagai,5.85,2026
+Batu Bara,9.38,2026
+Padang Lawas Utara,7.64,2026
+Padang Lawas,6.99,2026
+Labuhan Batu Selatan,6.47,2026
+Labuhan Batu Utara,8.11,2026
+Nias Utara,19.02,2026
+Nias Barat,20.98,2026
+Kota Sibolga,10.49,2026
+Kota Tanjung Balai,9.91,2026
+Kota Pematang Siantar,5.99,2026
+Kota Tebing Tinggi,8.23,2026
+Kota Medan,6.92,2026
+Kota Binjai,4.68,2026
+Kota Padangsidimpuan,5.31,2026
+Kota Gunungsitoli,12.86,2026
+SUMATERA BARAT,5.27,2026
+Kepulauan Mentawai,13.16,2026
+Pesisir Selatan,6.39,2026
+Solok,6.33,2026
+Sijunjung,5.21,2026
+Tanah Datar,3.44,2026
+Padang Pariaman,5.56,2026
+Agam,6.07,2026
+Lima Puluh Kota,5.86,2026
+Pasaman,5.84,2026
+Solok Selatan,5.87,2026
+Dharmasraya,4.35,2026
+Pasaman Barat,6.1,2026
+Kota Padang,3.75,2026
+Kota Solok,3.53,2026
+Kota Sawah Lunto,2.71,2026
+Kota Padang Panjang,5.11,2026
+Kota Bukittinggi,3.61,2026
+Kota Payakumbuh,4.84,2026
+Kota Pariaman,3.61,2026
+RIAU,6.19,2026
+Kuantan Singingi,6.66,2026
+Indragiri Hulu,5.58,2026
+Indragiri Hilir,5.16,2026
+Pelalawan,7.42,2026
+Siak,4.52,2026
+Kampar,6.52,2026
+Rokan Hulu,8.3,2026
+Bengkalis,6.45,2026
+Rokan Hilir,7.26,2026
+Kepulauan Meranti,21.57,2026
+Kota Pekanbaru,2.96,2026
+Kota Dumai,3.19,2026
+JAMBI,6.67,2026
+Kerinci,6.9,2026
+Merangin,7.53,2026
+Sarolangun,8.35,2026
+Batang Hari,7.94,2026
+Muaro Jambi,4.05,2026
+Tanjung Jabung Timur,9.46,2026
+Tanjung Jabung Barat,9.03,2026
+Tebo,5.18,2026
+Bungo,4.9,2026
+Kota Jambi,6.94,2026
+Kota Sungai Penuh,3.05,2026
+SUMATERA SELATAN,9.5,2026
+Ogan Komering Ulu,9.48,2026
+Ogan Komering Ilir,11.48,2026
+Muara Enim,8.98,2026
+Lahat,11.04,2026
+Musi Rawas,12.59,2026
+Musi Banyuasin,9.07,2026
+Banyu Asin,8.28,2026
+Ogan Komering Ulu Selatan,8.89,2026
+Ogan Komering Ulu Timur,8.55,2026
+Ogan Ilir,11.01,2026
+Empat Lawang,10.29,2026
+Penukal Abab Lematang Ilir,8.86,2026
+Musi Rawas Utara,11.7,2026
+Kota Palembang,8.35,2026
+Kota Prabumulih,9.37,2026
+Kota Pagar Alam,7.12,2026
+Kota Lubuklinggau,10.08,2026
+BENGKULU,11.83,2026
+Bengkulu Selatan,15.22,2026
+Rejang Lebong,11.28,2026
+Bengkulu Utara,10.01,2026
+Kaur,15.8,2026
+Seluma,15.69,2026
+Mukomuko,9.83,2026
+Lebong,10.09,2026
+Kepahiang,10.09,2026
+Bengkulu Tengah,9.39,2026
+Kota Bengkulu,11.65,2026
+LAMPUNG,9.31,2026
+Lampung Barat,9.27,2026
+Tanggamus,9.77,2026
+Lampung Selatan,11.36,2026
+Lampung Timur,11.16,2026
+Lampung Tengah,9.05,2026
+Lampung Utara,14.59,2026
+Way Kanan,8.8,2026
+Tulangbawang,6.96,2026
+Pesawaran,9.91,2026
+Pringsewu,6.9,2026
+Mesuji,5.36,2026
+Tulang Bawang Barat,6.09,2026
+Pesisir Barat,10.98,2026
+Kota Bandar Lampung,6.52,2026
+Kota Metro,5.95,2026
+KEP. BANGKA BELITUNG,4.75,2026
+Bangka,4.59,2026
+Belitung,5.77,2026
+Bangka Barat,3.18,2026
+Bangka Tengah,6.21,2026
+Bangka Selatan,3.63,2026
+Belitung Timur,6.37,2026
+Kota Pangkal Pinang,4.42,2026
+KEPULAUAN RIAU,4.09,2026
+Karimun,5.1,2026
+Bintan,4.41,2026
+Natuna,4.33,2026
+Lingga,8.57,2026
+Kepulauan Anambas,6.24,2026
+Kota Batam,3.44,2026
+Kota Tanjung Pinang,5.74,2026
+DKI JAKARTA,3.96,2026
+Kepulauan Seribu,11.58,2026
+Kota Jakarta Selatan,3.05,2026
+Kota Jakarta Timur,3.54,2026
+Kota Jakarta Pusat,4.18,2026
+Kota Jakarta Barat,3.5,2026
+Kota Jakarta Utara,6.2,2026
+JAWA BARAT,6.54,2026
+Bogor,5.77,2026
+Sukabumi,5.8,2026
+Cianjur,9.12,2026
+Bandung,5.67,2026
+Garut,8.77,2026
+Tasikmalaya,9.26,2026
+Ciamis,7.02,2026
+Kuningan,10.07,2026
+Cirebon,9.22,2026
+Majalengka,9.7,2026
+Sumedang,8.16,2026
+Indramayu,10.65,2026
+Subang,8.7,2026
+Purwakarta,7.51,2026
+Karawang,6.79,2026
+Bekasi,4.12,2026
+Bandung Barat,9.18,2026
+Pangandaran,7.76,2026
+Kota Bogor,5.41,2026
+Kota Sukabumi,6.78,2026
+Kota Bandung,3.67,2026
+Kota Cirebon,7.79,2026
+Kota Bekasi,3.77,2026
+Kota Depok,2.01,2026
+Kota Cimahi,4.1,2026
+Kota Tasikmalaya,9.34,2026
+Kota Banjar,5.43,2026
+JAWA TENGAH,9.21,2026
+Cilacap,9.24,2026
+Banyumas,10.58,2026
+Purbalingga,12.45,2026
+Banjarnegara,13.04,2026
+Kebumen,13.21,2026
+Purworejo,9.7,2026
+Wonosobo,13.12,2026
+Magelang,9.54,2026
+Boyolali,8.65,2026
+Klaten,10.49,2026
+Sukoharjo,6.83,2026
+Wonogiri,9.52,2026
+Karanganyar,8.45,2026
+Sragen,11.21,2026
+Grobogan,10.36,2026
+Blora,10.1,2026
+Rembang,12.83,2026
+Pati,8.0,2026
+Kudus,6.41,2026
+Jepara,5.63,2026
+Demak,10.41,2026
+Semarang,6.16,2026
+Temanggung,7.38,2026
+Kendal,8.07,2026
+Batang,7.68,2026
+Pekalongan,7.8,2026
+Pemalang,13.0,2026
+Tegal,6.11,2026
+Brebes,13.89,2026
+Kota Magelang,5.49,2026
+Kota Surakarta,7.31,2026
+Kota Salatiga,4.02,2026
+Kota Semarang,3.31,2026
+Kota Pekalongan,6.0,2026
+Kota Tegal,7.13,2026
+D I YOGYAKARTA,9.7,2026
+Kulon Progo,13.41,2026
+Bantul,10.98,2026
+Gunung Kidul,13.27,2026
+Sleman,6.55,2026
+Kota Yogyakarta,5.86,2026
+JAWA TIMUR,9.06,2026
+Pacitan,12.55,2026
+Ponorogo,8.57,2026
+Trenggalek,9.62,2026
+Tulungagung,5.73,2026
+Blitar,7.19,2026
+Kediri,9.58,2026
+Malang,8.67,2026
+Lumajang,8.33,2026
+Jember,8.0,2026
+Banyuwangi,5.6,2026
+Bondowoso,11.84,2026
+Situbondo,10.83,2026
+Probolinggo,15.51,2026
+Pasuruan,7.44,2026
+Sidoarjo,4.38,2026
+Mojokerto,8.34,2026
+Jombang,8.19,2026
+Nganjuk,9.7,2026
+Madiun,10.13,2026
+Magetan,8.97,2026
+Ngawi,13.27,2026
+Bojonegoro,10.69,2026
+Tuban,12.92,2026
+Lamongan,11.74,2026
+Gresik,9.8,2026
+Bangkalan,17.24,2026
+Sampang,19.33,2026
+Pamekasan,12.05,2026
+Sumenep,16.42,2026
+Kota Kediri,5.75,2026
+Kota Blitar,6.06,2026
+Kota Malang,3.68,2026
+Kota Probolinggo,5.01,2026
+Kota Pasuruan,5.96,2026
+Kota Mojokerto,4.91,2026
+Kota Madiun,2.92,2026
+Kota Surabaya,3.32,2026
+Kota Batu,2.84,2026
+BANTEN,5.38,2026
+Pandeglang,8.02,2026
+Lebak,7.5,2026
+Tangerang,6.05,2026
+Serang,4.46,2026
+Kota Tangerang,5.11,2026
+Kota Cilegon,3.27,2026
+Kota Serang,5.48,2026
+Kota Tangerang Selatan,2.26,2026
+BALI,3.44,2026
+Jembrana,4.3,2026
+Tabanan,3.95,2026
+Badung,1.75,2026
+Gianyar,3.62,2026
+Klungkung,4.76,2026
+Bangli,4.37,2026
+Karangasem,6.13,2026
+Buleleng,4.92,2026
+Kota Denpasar,1.73,2026
+NUSA TENGGARA BARAT,11.17,2026
+Lombok Barat,11.6,2026
+Lombok Tengah,10.34,2026
+Lombok Timur,12.68,2026
+Sumbawa,11.49,2026
+Dompu,10.7,2026
+Bima,11.92,2026
+Sumbawa Barat,10.55,2026
+Lombok Utara,19.42,2026
+Kota Mataram,6.18,2026
+Kota Bima,6.78,2026
+NUSA TENGGARA TIMUR,17.52,2026
+Sumba Barat,24.79,2026
+Sumba Timur,24.53,2026
+Kupang,18.44,2026
+Timor Tengah Selatan,23.28,2026
+Timor Tengah Utara,19.36,2026
+Belu,12.01,2026
+Alor,17.47,2026
+Lembata,21.41,2026
+Flores Timur,10.48,2026
+Sikka,10.72,2026
+Ende,20.56,2026
+Ngada,10.36,2026
+Manggarai,17.09,2026
+Rote Ndao,23.12,2026
+Manggarai Barat,15.11,2026
+Sumba Tengah,27.49,2026
+Sumba Barat Daya,23.74,2026
+Nagekeo,11.52,2026
+Manggarai Timur,22.01,2026
+Sabu Raijua,25.65,2026
+Malaka,12.42,2026
+Kota Kupang,7.3,2026
+KALIMANTAN BARAT,5.78,2026
+Sambas,5.99,2026
+Bengkayang,5.53,2026
+Landak,8.58,2026
+Mempawah,4.01,2026
+Sanggau,4.2,2026
+Ketapang,8.0,2026
+Sintang,7.35,2026
+Kapuas Hulu,6.16,2026
+Sekadau,5.13,2026
+Melawi,10.25,2026
+Kayong Utara,8.06,2026
+Kubu Raya,3.62,2026
+Kota Pontianak,3.68,2026
+Kota Singkawang,4.53,2026
+KALIMANTAN TENGAH,5.09,2026
+Kotawaringin Barat,4.49,2026
+Kotawaringin Timur,5.91,2026
+Kapuas,5.39,2026
+Barito Selatan,4.81,2026
+Barito Utara,5.16,2026
+Sukamara,4.1,2026
+Lamandau,3.34,2026
+Seruyan,6.66,2026
+Katingan,5.15,2026
+Pulang Pisau,4.76,2026
+Gunung Mas,4.62,2026
+Barito Timur,5.63,2026
+Murung Raya,6.62,2026
+Kota Palangka Raya,3.13,2026
+KALIMANTAN SELATAN,3.63,2026
+Tanah Laut,3.0,2026
+Kota Baru,4.13,2026
+Banjar,2.4,2026
+Barito Kuala,4.27,2026
+Tapin,2.66,2026
+Hulu Sungai Selatan,3.12,2026
+Hulu Sungai Tengah,4.93,2026
+Hulu Sungai Utara,4.52,2026
+Tabalong,4.49,2026
+Tanah Bumbu,2.98,2026
+Balangan,4.38,2026
+Kota Banjarmasin,4.25,2026
+Kota Banjar Baru,3.19,2026
+KALIMANTAN TIMUR,5.14,2026
+Paser,8.01,2026
+Kutai Barat,8.53,2026
+Kutai Kartanegara,6.71,2026
+Kutai Timur,7.77,2026
+Berau,4.1,2026
+Penajam Paser Utara,6.24,2026
+Mahakam Ulu,9.79,2026
+Kota Balikpapan,1.94,2026
+Kota Samarinda,3.61,2026
+Kota Bontang,2.83,2026
+KALIMANTAN UTARA,5.18,2026
+Malinau,4.92,2026
+Bulungan,6.19,2026
+Tana Tidung,3.82,2026
+Nunukan,5.23,2026
+Kota Tarakan,4.93,2026
+SULAWESI UTARA,6.32,2026
+Bolaang Mongondow,6.3,2026
+Minahasa,5.87,2026
+Kepulauan Sangihe,10.28,2026
+Kepulauan Talaud,7.77,2026
+Minahasa Selatan,8.0,2026
+Minahasa Utara,5.3,2026
+Bolaang Mongondow Utara,6.81,2026
+Siau Tagulandang Biaro,7.61,2026
+Minahasa Tenggara,9.48,2026
+Bolaang Mongondow Selatan,10.08,2026
+Bolaang Mongondow Timur,5.22,2026
+Kota Manado,4.67,2026
+Kota Bitung,5.53,2026
+Kota Tomohon,4.62,2026
+Kota Kotamobagu,4.88,2026
+SULAWESI TENGAH,10.46,2026
+Banggai Kepulauan,10.65,2026
+Banggai,5.74,2026
+Morowali,10.08,2026
+Poso,11.69,2026
+Donggala,14.47,2026
+Toli-Toli,12.08,2026
+Buol,12.34,2026
+Parigi Moutong,13.38,2026
+Tojo Una-Una,13.42,2026
+Sigi,9.76,2026
+Banggai Laut,12.38,2026
+Morowali Utara,10.3,2026
+Kota Palu,4.75,2026
+SULAWESI SELATAN,7.24,2026
+Kepulauan Selayar,9.99,2026
+Bulukumba,5.83,2026
+Bantaeng,7.37,2026
+Jeneponto,10.92,2026
+Takalar,6.78,2026
+Gowa,6.19,2026
+Sinjai,7.03,2026
+Maros,8.72,2026
+Pangkajene Dan Kepulauan,10.9,2026
+Barru,7.74,2026
+Bone,8.99,2026
+Soppeng,6.15,2026
+Wajo,5.31,2026
+Sidenreng Rappang,4.65,2026
+Pinrang,8.02,2026
+Enrekang,9.99,2026
+Luwu,10.12,2026
+Tana Toraja,9.87,2026
+Luwu Utara,10.61,2026
+Luwu Timur,5.52,2026
+Toraja Utara,9.8,2026
+Kota Makassar,4.24,2026
+Kota Parepare,4.34,2026
+Kota Palopo,7.02,2026
+SULAWESI TENGGARA,10.02,2026
+Buton,12.82,2026
+Muna,11.66,2026
+Konawe,11.46,2026
+Kolaka,9.93,2026
+Konawe Selatan,10.89,2026
+Bombana,9.49,2026
+Wakatobi,12.79,2026
+Kolaka Utara,12.24,2026
+Buton Utara,12.09,2026
+Konawe Utara,11.31,2026
+Kolaka Timur,12.44,2026
+Konawe Kepulauan,13.76,2026
+Muna Barat,12.71,2026
+Buton Tengah,13.16,2026
+Buton Selatan,12.6,2026
+Kota Kendari,4.12,2026
+Kota Baubau,6.35,2026
+GORONTALO,12.16,2026
+Boalemo,14.95,2026
+Gorontalo,13.56,2026
+Pohuwato,13.35,2026
+Bone Bolango,12.87,2026
+Gorontalo Utara,15.41,2026
+Kota Gorontalo,4.69,2026
+SULAWESI BARAT,10.0,2026
+Majene,13.27,2026
+Polewali Mandar,13.21,2026
+Mamasa,13.3,2026
+Mamuju,6.2,2026
+Mamuju Utara,5.25,2026
+Mamuju Tengah,7.28,2026
+MALUKU,14.91,2026
+Maluku Tenggara Barat,22.97,2026
+Maluku Tenggara,20.35,2026
+Maluku Tengah,16.19,2026
+Buru,14.49,2026
+Kepulauan Aru,22.82,2026
+Seram Bagian Barat,21.27,2026
+Seram Bagian Timur,20.58,2026
+Maluku Barat Daya,27.49,2026
+Buru Selatan,14.57,2026
+Kota Ambon,4.12,2026
+Kota Tual,18.74,2026
+MALUKU UTARA,5.79,2026
+Halmahera Barat,7.59,2026
+Halmahera Tengah,8.77,2026
+Kepulauan Sula,7.33,2026
+Halmahera Selatan,4.96,2026
+Halmahera Utara,4.48,2026
+Halmahera Timur,10.72,2026
+Pulau Morotai,4.64,2026
+Pulau Taliabu,6.78,2026
+Kota Ternate,3.31,2026
+Kota Tidore Kepulauan,6.23,2026
+PAPUA BARAT,18.68,2026
+Fakfak,18.08,2026
+Kaimana,13.35,2026
+Teluk Wondama,25.64,2026
+Teluk Bintuni,22.43,2026
+Manokwari,15.31,2026
+Manokwari Selatan,23.42,2026
+Pegunungan Arfak,28.44,2026
+PAPUA BARAT DAYA,16.49,2026
+Raja Ampat,15.51,2026
+Sorong,23.1,2026
+Sorong Selatan,17.4,2026
+Maybrat,28.28,2026
+Tambrauw,28.43,2026
+Kota Sorong,11.85,2026
+PAPUA,18.39,2026
+Jayapura,12.77,2026
+Kepulauan Yapen,27.1,2026
+Biak Numfor,24.22,2026
+Sarmi,14.36,2026
+Keerom,16.65,2026
+Waropen,32.17,2026
+Supiori,42.38,2026
+Mamberamo Raya,34.28,2026
+Kota Jayapura,11.36,2026
+PAPUA SELATAN,18.54,2026
+Merauke,10.63,2026
+Boven Digoel,19.67,2026
+Mappi,26.65,2026
+Asmat,27.48,2026
+PAPUA TENGAH,30.41,2026
+Mimika,15.12,2026
+Dogiyai,29.02,2026
+Deiyai,37.16,2026
+Nabire,25.02,2026
+Paniai,37.51,2026
+Intan Jaya,43.74,2026
+Puncak,36.67,2026
+Puncak Jaya,39.15,2026
+PAPUA PEGUNUNGAN,26.34,2026
+Nduga,27.92,2026
+Jayawijaya,26.29,2026
+Lanny Jaya,28.32,2026
+Tolikara,24.11,2026
+Mamberamo Tengah,28.67,2026
+Yalimo,24.39,2026
+Yahukimo,25.84,2026
+Pegunungan Bintang,24.43,2026
