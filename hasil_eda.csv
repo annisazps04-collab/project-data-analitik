@@ -1,0 +1,515 @@
+wilayah,persentase_kemiskinan,tahun,jenis_wilayah,provinsi
+Simeulue,15.12,2026,Kabupaten/Kota,ACEH
+Aceh Singkil,16.8,2026,Kabupaten/Kota,ACEH
+Aceh Selatan,9.63,2026,Kabupaten/Kota,ACEH
+Aceh Tenggara,9.71,2026,Kabupaten/Kota,ACEH
+Aceh Timur,11.66,2026,Kabupaten/Kota,ACEH
+Aceh Tengah,12.5,2026,Kabupaten/Kota,ACEH
+Aceh Barat,15.33,2026,Kabupaten/Kota,ACEH
+Aceh Besar,10.92,2026,Kabupaten/Kota,ACEH
+Pidie,16.45,2026,Kabupaten/Kota,ACEH
+Bireuen,10.41,2026,Kabupaten/Kota,ACEH
+Aceh Utara,14.45,2026,Kabupaten/Kota,ACEH
+Aceh Barat Daya,12.95,2026,Kabupaten/Kota,ACEH
+Gayo Lues,17.03,2026,Kabupaten/Kota,ACEH
+Aceh Tamiang,11.19,2026,Kabupaten/Kota,ACEH
+Nagan Raya,15.48,2026,Kabupaten/Kota,ACEH
+Aceh Jaya,10.16,2026,Kabupaten/Kota,ACEH
+Bener Meriah,16.41,2026,Kabupaten/Kota,ACEH
+Pidie Jaya,16.45,2026,Kabupaten/Kota,ACEH
+Kota Banda Aceh,5.26,2026,Kabupaten/Kota,ACEH
+Kota Sabang,12.62,2026,Kabupaten/Kota,ACEH
+Kota Langsa,7.9,2026,Kabupaten/Kota,ACEH
+Kota Lhokseumawe,8.85,2026,Kabupaten/Kota,ACEH
+Kota Subulussalam,13.69,2026,Kabupaten/Kota,ACEH
+Nias,13.59,2026,Kabupaten/Kota,SUMATERA UTARA
+Mandailing Natal,7.78,2026,Kabupaten/Kota,SUMATERA UTARA
+Tapanuli Selatan,6.19,2026,Kabupaten/Kota,SUMATERA UTARA
+Tapanuli Tengah,11.32,2026,Kabupaten/Kota,SUMATERA UTARA
+Tapanuli Utara,7.45,2026,Kabupaten/Kota,SUMATERA UTARA
+Toba Samosir,7.09,2026,Kabupaten/Kota,SUMATERA UTARA
+Labuhan Batu,7.08,2026,Kabupaten/Kota,SUMATERA UTARA
+Asahan,7.02,2026,Kabupaten/Kota,SUMATERA UTARA
+Simalungun,6.76,2026,Kabupaten/Kota,SUMATERA UTARA
+Dairi,6.41,2026,Kabupaten/Kota,SUMATERA UTARA
+Karo,6.58,2026,Kabupaten/Kota,SUMATERA UTARA
+Deli Serdang,3.12,2026,Kabupaten/Kota,SUMATERA UTARA
+Langkat,8.45,2026,Kabupaten/Kota,SUMATERA UTARA
+Nias Selatan,15.1,2026,Kabupaten/Kota,SUMATERA UTARA
+Humbang Hasundutan,7.61,2026,Kabupaten/Kota,SUMATERA UTARA
+Pakpak Bharat,6.13,2026,Kabupaten/Kota,SUMATERA UTARA
+Samosir,9.93,2026,Kabupaten/Kota,SUMATERA UTARA
+Serdang Bedagai,5.85,2026,Kabupaten/Kota,SUMATERA UTARA
+Batu Bara,9.38,2026,Kabupaten/Kota,SUMATERA UTARA
+Padang Lawas Utara,7.64,2026,Kabupaten/Kota,SUMATERA UTARA
+Padang Lawas,6.99,2026,Kabupaten/Kota,SUMATERA UTARA
+Labuhan Batu Selatan,6.47,2026,Kabupaten/Kota,SUMATERA UTARA
+Labuhan Batu Utara,8.11,2026,Kabupaten/Kota,SUMATERA UTARA
+Nias Utara,19.02,2026,Kabupaten/Kota,SUMATERA UTARA
+Nias Barat,20.98,2026,Kabupaten/Kota,SUMATERA UTARA
+Kota Sibolga,10.49,2026,Kabupaten/Kota,SUMATERA UTARA
+Kota Tanjung Balai,9.91,2026,Kabupaten/Kota,SUMATERA UTARA
+Kota Pematang Siantar,5.99,2026,Kabupaten/Kota,SUMATERA UTARA
+Kota Tebing Tinggi,8.23,2026,Kabupaten/Kota,SUMATERA UTARA
+Kota Medan,6.92,2026,Kabupaten/Kota,SUMATERA UTARA
+Kota Binjai,4.68,2026,Kabupaten/Kota,SUMATERA UTARA
+Kota Padangsidimpuan,5.31,2026,Kabupaten/Kota,SUMATERA UTARA
+Kota Gunungsitoli,12.86,2026,Kabupaten/Kota,SUMATERA UTARA
+Kepulauan Mentawai,13.16,2026,Kabupaten/Kota,SUMATERA BARAT
+Pesisir Selatan,6.39,2026,Kabupaten/Kota,SUMATERA BARAT
+Solok,6.33,2026,Kabupaten/Kota,SUMATERA BARAT
+Sijunjung,5.21,2026,Kabupaten/Kota,SUMATERA BARAT
+Tanah Datar,3.44,2026,Kabupaten/Kota,SUMATERA BARAT
+Padang Pariaman,5.56,2026,Kabupaten/Kota,SUMATERA BARAT
+Agam,6.07,2026,Kabupaten/Kota,SUMATERA BARAT
+Lima Puluh Kota,5.86,2026,Kabupaten/Kota,SUMATERA BARAT
+Pasaman,5.84,2026,Kabupaten/Kota,SUMATERA BARAT
+Solok Selatan,5.87,2026,Kabupaten/Kota,SUMATERA BARAT
+Dharmasraya,4.35,2026,Kabupaten/Kota,SUMATERA BARAT
+Pasaman Barat,6.1,2026,Kabupaten/Kota,SUMATERA BARAT
+Kota Padang,3.75,2026,Kabupaten/Kota,SUMATERA BARAT
+Kota Solok,3.53,2026,Kabupaten/Kota,SUMATERA BARAT
+Kota Sawah Lunto,2.71,2026,Kabupaten/Kota,SUMATERA BARAT
+Kota Padang Panjang,5.11,2026,Kabupaten/Kota,SUMATERA BARAT
+Kota Bukittinggi,3.61,2026,Kabupaten/Kota,SUMATERA BARAT
+Kota Payakumbuh,4.84,2026,Kabupaten/Kota,SUMATERA BARAT
+Kota Pariaman,3.61,2026,Kabupaten/Kota,SUMATERA BARAT
+Kuantan Singingi,6.66,2026,Kabupaten/Kota,RIAU
+Indragiri Hulu,5.58,2026,Kabupaten/Kota,RIAU
+Indragiri Hilir,5.16,2026,Kabupaten/Kota,RIAU
+Pelalawan,7.42,2026,Kabupaten/Kota,RIAU
+Siak,4.52,2026,Kabupaten/Kota,RIAU
+Kampar,6.52,2026,Kabupaten/Kota,RIAU
+Rokan Hulu,8.3,2026,Kabupaten/Kota,RIAU
+Bengkalis,6.45,2026,Kabupaten/Kota,RIAU
+Rokan Hilir,7.26,2026,Kabupaten/Kota,RIAU
+Kepulauan Meranti,21.57,2026,Kabupaten/Kota,RIAU
+Kota Pekanbaru,2.96,2026,Kabupaten/Kota,RIAU
+Kota Dumai,3.19,2026,Kabupaten/Kota,RIAU
+Kerinci,6.9,2026,Kabupaten/Kota,JAMBI
+Merangin,7.53,2026,Kabupaten/Kota,JAMBI
+Sarolangun,8.35,2026,Kabupaten/Kota,JAMBI
+Batang Hari,7.94,2026,Kabupaten/Kota,JAMBI
+Muaro Jambi,4.05,2026,Kabupaten/Kota,JAMBI
+Tanjung Jabung Timur,9.46,2026,Kabupaten/Kota,JAMBI
+Tanjung Jabung Barat,9.03,2026,Kabupaten/Kota,JAMBI
+Tebo,5.18,2026,Kabupaten/Kota,JAMBI
+Bungo,4.9,2026,Kabupaten/Kota,JAMBI
+Kota Jambi,6.94,2026,Kabupaten/Kota,JAMBI
+Kota Sungai Penuh,3.05,2026,Kabupaten/Kota,JAMBI
+Ogan Komering Ulu,9.48,2026,Kabupaten/Kota,SUMATERA SELATAN
+Ogan Komering Ilir,11.48,2026,Kabupaten/Kota,SUMATERA SELATAN
+Muara Enim,8.98,2026,Kabupaten/Kota,SUMATERA SELATAN
+Lahat,11.04,2026,Kabupaten/Kota,SUMATERA SELATAN
+Musi Rawas,12.59,2026,Kabupaten/Kota,SUMATERA SELATAN
+Musi Banyuasin,9.07,2026,Kabupaten/Kota,SUMATERA SELATAN
+Banyu Asin,8.28,2026,Kabupaten/Kota,SUMATERA SELATAN
+Ogan Komering Ulu Selatan,8.89,2026,Kabupaten/Kota,SUMATERA SELATAN
+Ogan Komering Ulu Timur,8.55,2026,Kabupaten/Kota,SUMATERA SELATAN
+Ogan Ilir,11.01,2026,Kabupaten/Kota,SUMATERA SELATAN
+Empat Lawang,10.29,2026,Kabupaten/Kota,SUMATERA SELATAN
+Penukal Abab Lematang Ilir,8.86,2026,Kabupaten/Kota,SUMATERA SELATAN
+Musi Rawas Utara,11.7,2026,Kabupaten/Kota,SUMATERA SELATAN
+Kota Palembang,8.35,2026,Kabupaten/Kota,SUMATERA SELATAN
+Kota Prabumulih,9.37,2026,Kabupaten/Kota,SUMATERA SELATAN
+Kota Pagar Alam,7.12,2026,Kabupaten/Kota,SUMATERA SELATAN
+Kota Lubuklinggau,10.08,2026,Kabupaten/Kota,SUMATERA SELATAN
+Bengkulu Selatan,15.22,2026,Kabupaten/Kota,BENGKULU
+Rejang Lebong,11.28,2026,Kabupaten/Kota,BENGKULU
+Bengkulu Utara,10.01,2026,Kabupaten/Kota,BENGKULU
+Kaur,15.8,2026,Kabupaten/Kota,BENGKULU
+Seluma,15.69,2026,Kabupaten/Kota,BENGKULU
+Mukomuko,9.83,2026,Kabupaten/Kota,BENGKULU
+Lebong,10.09,2026,Kabupaten/Kota,BENGKULU
+Kepahiang,10.09,2026,Kabupaten/Kota,BENGKULU
+Bengkulu Tengah,9.39,2026,Kabupaten/Kota,BENGKULU
+Kota Bengkulu,11.65,2026,Kabupaten/Kota,BENGKULU
+Lampung Barat,9.27,2026,Kabupaten/Kota,LAMPUNG
+Tanggamus,9.77,2026,Kabupaten/Kota,LAMPUNG
+Lampung Selatan,11.36,2026,Kabupaten/Kota,LAMPUNG
+Lampung Timur,11.16,2026,Kabupaten/Kota,LAMPUNG
+Lampung Tengah,9.05,2026,Kabupaten/Kota,LAMPUNG
+Lampung Utara,14.59,2026,Kabupaten/Kota,LAMPUNG
+Way Kanan,8.8,2026,Kabupaten/Kota,LAMPUNG
+Tulangbawang,6.96,2026,Kabupaten/Kota,LAMPUNG
+Pesawaran,9.91,2026,Kabupaten/Kota,LAMPUNG
+Pringsewu,6.9,2026,Kabupaten/Kota,LAMPUNG
+Mesuji,5.36,2026,Kabupaten/Kota,LAMPUNG
+Tulang Bawang Barat,6.09,2026,Kabupaten/Kota,LAMPUNG
+Pesisir Barat,10.98,2026,Kabupaten/Kota,LAMPUNG
+Kota Bandar Lampung,6.52,2026,Kabupaten/Kota,LAMPUNG
+Kota Metro,5.95,2026,Kabupaten/Kota,LAMPUNG
+Bangka,4.59,2026,Kabupaten/Kota,KEP. BANGKA BELITUNG
+Belitung,5.77,2026,Kabupaten/Kota,KEP. BANGKA BELITUNG
+Bangka Barat,3.18,2026,Kabupaten/Kota,KEP. BANGKA BELITUNG
+Bangka Tengah,6.21,2026,Kabupaten/Kota,KEP. BANGKA BELITUNG
+Bangka Selatan,3.63,2026,Kabupaten/Kota,KEP. BANGKA BELITUNG
+Belitung Timur,6.37,2026,Kabupaten/Kota,KEP. BANGKA BELITUNG
+Kota Pangkal Pinang,4.42,2026,Kabupaten/Kota,KEP. BANGKA BELITUNG
+Karimun,5.1,2026,Kabupaten/Kota,KEPULAUAN RIAU
+Bintan,4.41,2026,Kabupaten/Kota,KEPULAUAN RIAU
+Natuna,4.33,2026,Kabupaten/Kota,KEPULAUAN RIAU
+Lingga,8.57,2026,Kabupaten/Kota,KEPULAUAN RIAU
+Kepulauan Anambas,6.24,2026,Kabupaten/Kota,KEPULAUAN RIAU
+Kota Batam,3.44,2026,Kabupaten/Kota,KEPULAUAN RIAU
+Kota Tanjung Pinang,5.74,2026,Kabupaten/Kota,KEPULAUAN RIAU
+Kepulauan Seribu,11.58,2026,Kabupaten/Kota,DKI JAKARTA
+Kota Jakarta Selatan,3.05,2026,Kabupaten/Kota,DKI JAKARTA
+Kota Jakarta Timur,3.54,2026,Kabupaten/Kota,DKI JAKARTA
+Kota Jakarta Pusat,4.18,2026,Kabupaten/Kota,DKI JAKARTA
+Kota Jakarta Barat,3.5,2026,Kabupaten/Kota,DKI JAKARTA
+Kota Jakarta Utara,6.2,2026,Kabupaten/Kota,DKI JAKARTA
+Bogor,5.77,2026,Kabupaten/Kota,JAWA BARAT
+Sukabumi,5.8,2026,Kabupaten/Kota,JAWA BARAT
+Cianjur,9.12,2026,Kabupaten/Kota,JAWA BARAT
+Bandung,5.67,2026,Kabupaten/Kota,JAWA BARAT
+Garut,8.77,2026,Kabupaten/Kota,JAWA BARAT
+Tasikmalaya,9.26,2026,Kabupaten/Kota,JAWA BARAT
+Ciamis,7.02,2026,Kabupaten/Kota,JAWA BARAT
+Kuningan,10.07,2026,Kabupaten/Kota,JAWA BARAT
+Cirebon,9.22,2026,Kabupaten/Kota,JAWA BARAT
+Majalengka,9.7,2026,Kabupaten/Kota,JAWA BARAT
+Sumedang,8.16,2026,Kabupaten/Kota,JAWA BARAT
+Indramayu,10.65,2026,Kabupaten/Kota,JAWA BARAT
+Subang,8.7,2026,Kabupaten/Kota,JAWA BARAT
+Purwakarta,7.51,2026,Kabupaten/Kota,JAWA BARAT
+Karawang,6.79,2026,Kabupaten/Kota,JAWA BARAT
+Bekasi,4.12,2026,Kabupaten/Kota,JAWA BARAT
+Bandung Barat,9.18,2026,Kabupaten/Kota,JAWA BARAT
+Pangandaran,7.76,2026,Kabupaten/Kota,JAWA BARAT
+Kota Bogor,5.41,2026,Kabupaten/Kota,JAWA BARAT
+Kota Sukabumi,6.78,2026,Kabupaten/Kota,JAWA BARAT
+Kota Bandung,3.67,2026,Kabupaten/Kota,JAWA BARAT
+Kota Cirebon,7.79,2026,Kabupaten/Kota,JAWA BARAT
+Kota Bekasi,3.77,2026,Kabupaten/Kota,JAWA BARAT
+Kota Depok,2.01,2026,Kabupaten/Kota,JAWA BARAT
+Kota Cimahi,4.1,2026,Kabupaten/Kota,JAWA BARAT
+Kota Tasikmalaya,9.34,2026,Kabupaten/Kota,JAWA BARAT
+Kota Banjar,5.43,2026,Kabupaten/Kota,JAWA BARAT
+Cilacap,9.24,2026,Kabupaten/Kota,JAWA TENGAH
+Banyumas,10.58,2026,Kabupaten/Kota,JAWA TENGAH
+Purbalingga,12.45,2026,Kabupaten/Kota,JAWA TENGAH
+Banjarnegara,13.04,2026,Kabupaten/Kota,JAWA TENGAH
+Kebumen,13.21,2026,Kabupaten/Kota,JAWA TENGAH
+Purworejo,9.7,2026,Kabupaten/Kota,JAWA TENGAH
+Wonosobo,13.12,2026,Kabupaten/Kota,JAWA TENGAH
+Magelang,9.54,2026,Kabupaten/Kota,JAWA TENGAH
+Boyolali,8.65,2026,Kabupaten/Kota,JAWA TENGAH
+Klaten,10.49,2026,Kabupaten/Kota,JAWA TENGAH
+Sukoharjo,6.83,2026,Kabupaten/Kota,JAWA TENGAH
+Wonogiri,9.52,2026,Kabupaten/Kota,JAWA TENGAH
+Karanganyar,8.45,2026,Kabupaten/Kota,JAWA TENGAH
+Sragen,11.21,2026,Kabupaten/Kota,JAWA TENGAH
+Grobogan,10.36,2026,Kabupaten/Kota,JAWA TENGAH
+Blora,10.1,2026,Kabupaten/Kota,JAWA TENGAH
+Rembang,12.83,2026,Kabupaten/Kota,JAWA TENGAH
+Pati,8.0,2026,Kabupaten/Kota,JAWA TENGAH
+Kudus,6.41,2026,Kabupaten/Kota,JAWA TENGAH
+Jepara,5.63,2026,Kabupaten/Kota,JAWA TENGAH
+Demak,10.41,2026,Kabupaten/Kota,JAWA TENGAH
+Semarang,6.16,2026,Kabupaten/Kota,JAWA TENGAH
+Temanggung,7.38,2026,Kabupaten/Kota,JAWA TENGAH
+Kendal,8.07,2026,Kabupaten/Kota,JAWA TENGAH
+Batang,7.68,2026,Kabupaten/Kota,JAWA TENGAH
+Pekalongan,7.8,2026,Kabupaten/Kota,JAWA TENGAH
+Pemalang,13.0,2026,Kabupaten/Kota,JAWA TENGAH
+Tegal,6.11,2026,Kabupaten/Kota,JAWA TENGAH
+Brebes,13.89,2026,Kabupaten/Kota,JAWA TENGAH
+Kota Magelang,5.49,2026,Kabupaten/Kota,JAWA TENGAH
+Kota Surakarta,7.31,2026,Kabupaten/Kota,JAWA TENGAH
+Kota Salatiga,4.02,2026,Kabupaten/Kota,JAWA TENGAH
+Kota Semarang,3.31,2026,Kabupaten/Kota,JAWA TENGAH
+Kota Pekalongan,6.0,2026,Kabupaten/Kota,JAWA TENGAH
+Kota Tegal,7.13,2026,Kabupaten/Kota,JAWA TENGAH
+Kulon Progo,13.41,2026,Kabupaten/Kota,D I YOGYAKARTA
+Bantul,10.98,2026,Kabupaten/Kota,D I YOGYAKARTA
+Gunung Kidul,13.27,2026,Kabupaten/Kota,D I YOGYAKARTA
+Sleman,6.55,2026,Kabupaten/Kota,D I YOGYAKARTA
+Kota Yogyakarta,5.86,2026,Kabupaten/Kota,D I YOGYAKARTA
+Pacitan,12.55,2026,Kabupaten/Kota,JAWA TIMUR
+Ponorogo,8.57,2026,Kabupaten/Kota,JAWA TIMUR
+Trenggalek,9.62,2026,Kabupaten/Kota,JAWA TIMUR
+Tulungagung,5.73,2026,Kabupaten/Kota,JAWA TIMUR
+Blitar,7.19,2026,Kabupaten/Kota,JAWA TIMUR
+Kediri,9.58,2026,Kabupaten/Kota,JAWA TIMUR
+Malang,8.67,2026,Kabupaten/Kota,JAWA TIMUR
+Lumajang,8.33,2026,Kabupaten/Kota,JAWA TIMUR
+Jember,8.0,2026,Kabupaten/Kota,JAWA TIMUR
+Banyuwangi,5.6,2026,Kabupaten/Kota,JAWA TIMUR
+Bondowoso,11.84,2026,Kabupaten/Kota,JAWA TIMUR
+Situbondo,10.83,2026,Kabupaten/Kota,JAWA TIMUR
+Probolinggo,15.51,2026,Kabupaten/Kota,JAWA TIMUR
+Pasuruan,7.44,2026,Kabupaten/Kota,JAWA TIMUR
+Sidoarjo,4.38,2026,Kabupaten/Kota,JAWA TIMUR
+Mojokerto,8.34,2026,Kabupaten/Kota,JAWA TIMUR
+Jombang,8.19,2026,Kabupaten/Kota,JAWA TIMUR
+Nganjuk,9.7,2026,Kabupaten/Kota,JAWA TIMUR
+Madiun,10.13,2026,Kabupaten/Kota,JAWA TIMUR
+Magetan,8.97,2026,Kabupaten/Kota,JAWA TIMUR
+Ngawi,13.27,2026,Kabupaten/Kota,JAWA TIMUR
+Bojonegoro,10.69,2026,Kabupaten/Kota,JAWA TIMUR
+Tuban,12.92,2026,Kabupaten/Kota,JAWA TIMUR
+Lamongan,11.74,2026,Kabupaten/Kota,JAWA TIMUR
+Gresik,9.8,2026,Kabupaten/Kota,JAWA TIMUR
+Bangkalan,17.24,2026,Kabupaten/Kota,JAWA TIMUR
+Sampang,19.33,2026,Kabupaten/Kota,JAWA TIMUR
+Pamekasan,12.05,2026,Kabupaten/Kota,JAWA TIMUR
+Sumenep,16.42,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Kediri,5.75,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Blitar,6.06,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Malang,3.68,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Probolinggo,5.01,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Pasuruan,5.96,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Mojokerto,4.91,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Madiun,2.92,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Surabaya,3.32,2026,Kabupaten/Kota,JAWA TIMUR
+Kota Batu,2.84,2026,Kabupaten/Kota,JAWA TIMUR
+Pandeglang,8.02,2026,Kabupaten/Kota,BANTEN
+Lebak,7.5,2026,Kabupaten/Kota,BANTEN
+Tangerang,6.05,2026,Kabupaten/Kota,BANTEN
+Serang,4.46,2026,Kabupaten/Kota,BANTEN
+Kota Tangerang,5.11,2026,Kabupaten/Kota,BANTEN
+Kota Cilegon,3.27,2026,Kabupaten/Kota,BANTEN
+Kota Serang,5.48,2026,Kabupaten/Kota,BANTEN
+Kota Tangerang Selatan,2.26,2026,Kabupaten/Kota,BANTEN
+Jembrana,4.3,2026,Kabupaten/Kota,BALI
+Tabanan,3.95,2026,Kabupaten/Kota,BALI
+Badung,1.75,2026,Kabupaten/Kota,BALI
+Gianyar,3.62,2026,Kabupaten/Kota,BALI
+Klungkung,4.76,2026,Kabupaten/Kota,BALI
+Bangli,4.37,2026,Kabupaten/Kota,BALI
+Karangasem,6.13,2026,Kabupaten/Kota,BALI
+Buleleng,4.92,2026,Kabupaten/Kota,BALI
+Kota Denpasar,1.73,2026,Kabupaten/Kota,BALI
+Lombok Barat,11.6,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Lombok Tengah,10.34,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Lombok Timur,12.68,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Sumbawa,11.49,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Dompu,10.7,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Bima,11.92,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Sumbawa Barat,10.55,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Lombok Utara,19.42,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Kota Mataram,6.18,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Kota Bima,6.78,2026,Kabupaten/Kota,NUSA TENGGARA BARAT
+Sumba Barat,24.79,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Sumba Timur,24.53,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Kupang,18.44,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Timor Tengah Selatan,23.28,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Timor Tengah Utara,19.36,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Belu,12.01,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Alor,17.47,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Lembata,21.41,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Flores Timur,10.48,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Sikka,10.72,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Ende,20.56,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Ngada,10.36,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Manggarai,17.09,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Rote Ndao,23.12,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Manggarai Barat,15.11,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Sumba Tengah,27.49,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Sumba Barat Daya,23.74,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Nagekeo,11.52,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Manggarai Timur,22.01,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Sabu Raijua,25.65,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Malaka,12.42,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Kota Kupang,7.3,2026,Kabupaten/Kota,NUSA TENGGARA TIMUR
+Sambas,5.99,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Bengkayang,5.53,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Landak,8.58,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Mempawah,4.01,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Sanggau,4.2,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Ketapang,8.0,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Sintang,7.35,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Kapuas Hulu,6.16,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Sekadau,5.13,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Melawi,10.25,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Kayong Utara,8.06,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Kubu Raya,3.62,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Kota Pontianak,3.68,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Kota Singkawang,4.53,2026,Kabupaten/Kota,KALIMANTAN BARAT
+Kotawaringin Barat,4.49,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Kotawaringin Timur,5.91,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Kapuas,5.39,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Barito Selatan,4.81,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Barito Utara,5.16,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Sukamara,4.1,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Lamandau,3.34,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Seruyan,6.66,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Katingan,5.15,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Pulang Pisau,4.76,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Gunung Mas,4.62,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Barito Timur,5.63,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Murung Raya,6.62,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Kota Palangka Raya,3.13,2026,Kabupaten/Kota,KALIMANTAN TENGAH
+Tanah Laut,3.0,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Kota Baru,4.13,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Banjar,2.4,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Barito Kuala,4.27,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Tapin,2.66,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Hulu Sungai Selatan,3.12,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Hulu Sungai Tengah,4.93,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Hulu Sungai Utara,4.52,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Tabalong,4.49,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Tanah Bumbu,2.98,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Balangan,4.38,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Kota Banjarmasin,4.25,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Kota Banjar Baru,3.19,2026,Kabupaten/Kota,KALIMANTAN SELATAN
+Paser,8.01,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Kutai Barat,8.53,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Kutai Kartanegara,6.71,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Kutai Timur,7.77,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Berau,4.1,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Penajam Paser Utara,6.24,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Mahakam Ulu,9.79,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Kota Balikpapan,1.94,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Kota Samarinda,3.61,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Kota Bontang,2.83,2026,Kabupaten/Kota,KALIMANTAN TIMUR
+Malinau,4.92,2026,Kabupaten/Kota,KALIMANTAN UTARA
+Bulungan,6.19,2026,Kabupaten/Kota,KALIMANTAN UTARA
+Tana Tidung,3.82,2026,Kabupaten/Kota,KALIMANTAN UTARA
+Nunukan,5.23,2026,Kabupaten/Kota,KALIMANTAN UTARA
+Kota Tarakan,4.93,2026,Kabupaten/Kota,KALIMANTAN UTARA
+Bolaang Mongondow,6.3,2026,Kabupaten/Kota,SULAWESI UTARA
+Minahasa,5.87,2026,Kabupaten/Kota,SULAWESI UTARA
+Kepulauan Sangihe,10.28,2026,Kabupaten/Kota,SULAWESI UTARA
+Kepulauan Talaud,7.77,2026,Kabupaten/Kota,SULAWESI UTARA
+Minahasa Selatan,8.0,2026,Kabupaten/Kota,SULAWESI UTARA
+Minahasa Utara,5.3,2026,Kabupaten/Kota,SULAWESI UTARA
+Bolaang Mongondow Utara,6.81,2026,Kabupaten/Kota,SULAWESI UTARA
+Siau Tagulandang Biaro,7.61,2026,Kabupaten/Kota,SULAWESI UTARA
+Minahasa Tenggara,9.48,2026,Kabupaten/Kota,SULAWESI UTARA
+Bolaang Mongondow Selatan,10.08,2026,Kabupaten/Kota,SULAWESI UTARA
+Bolaang Mongondow Timur,5.22,2026,Kabupaten/Kota,SULAWESI UTARA
+Kota Manado,4.67,2026,Kabupaten/Kota,SULAWESI UTARA
+Kota Bitung,5.53,2026,Kabupaten/Kota,SULAWESI UTARA
+Kota Tomohon,4.62,2026,Kabupaten/Kota,SULAWESI UTARA
+Kota Kotamobagu,4.88,2026,Kabupaten/Kota,SULAWESI UTARA
+Banggai Kepulauan,10.65,2026,Kabupaten/Kota,SULAWESI TENGAH
+Banggai,5.74,2026,Kabupaten/Kota,SULAWESI TENGAH
+Morowali,10.08,2026,Kabupaten/Kota,SULAWESI TENGAH
+Poso,11.69,2026,Kabupaten/Kota,SULAWESI TENGAH
+Donggala,14.47,2026,Kabupaten/Kota,SULAWESI TENGAH
+Toli-Toli,12.08,2026,Kabupaten/Kota,SULAWESI TENGAH
+Buol,12.34,2026,Kabupaten/Kota,SULAWESI TENGAH
+Parigi Moutong,13.38,2026,Kabupaten/Kota,SULAWESI TENGAH
+Tojo Una-Una,13.42,2026,Kabupaten/Kota,SULAWESI TENGAH
+Sigi,9.76,2026,Kabupaten/Kota,SULAWESI TENGAH
+Banggai Laut,12.38,2026,Kabupaten/Kota,SULAWESI TENGAH
+Morowali Utara,10.3,2026,Kabupaten/Kota,SULAWESI TENGAH
+Kota Palu,4.75,2026,Kabupaten/Kota,SULAWESI TENGAH
+Kepulauan Selayar,9.99,2026,Kabupaten/Kota,SULAWESI SELATAN
+Bulukumba,5.83,2026,Kabupaten/Kota,SULAWESI SELATAN
+Bantaeng,7.37,2026,Kabupaten/Kota,SULAWESI SELATAN
+Jeneponto,10.92,2026,Kabupaten/Kota,SULAWESI SELATAN
+Takalar,6.78,2026,Kabupaten/Kota,SULAWESI SELATAN
+Gowa,6.19,2026,Kabupaten/Kota,SULAWESI SELATAN
+Sinjai,7.03,2026,Kabupaten/Kota,SULAWESI SELATAN
+Maros,8.72,2026,Kabupaten/Kota,SULAWESI SELATAN
+Pangkajene Dan Kepulauan,10.9,2026,Kabupaten/Kota,SULAWESI SELATAN
+Barru,7.74,2026,Kabupaten/Kota,SULAWESI SELATAN
+Bone,8.99,2026,Kabupaten/Kota,SULAWESI SELATAN
+Soppeng,6.15,2026,Kabupaten/Kota,SULAWESI SELATAN
+Wajo,5.31,2026,Kabupaten/Kota,SULAWESI SELATAN
+Sidenreng Rappang,4.65,2026,Kabupaten/Kota,SULAWESI SELATAN
+Pinrang,8.02,2026,Kabupaten/Kota,SULAWESI SELATAN
+Enrekang,9.99,2026,Kabupaten/Kota,SULAWESI SELATAN
+Luwu,10.12,2026,Kabupaten/Kota,SULAWESI SELATAN
+Tana Toraja,9.87,2026,Kabupaten/Kota,SULAWESI SELATAN
+Luwu Utara,10.61,2026,Kabupaten/Kota,SULAWESI SELATAN
+Luwu Timur,5.52,2026,Kabupaten/Kota,SULAWESI SELATAN
+Toraja Utara,9.8,2026,Kabupaten/Kota,SULAWESI SELATAN
+Kota Makassar,4.24,2026,Kabupaten/Kota,SULAWESI SELATAN
+Kota Parepare,4.34,2026,Kabupaten/Kota,SULAWESI SELATAN
+Kota Palopo,7.02,2026,Kabupaten/Kota,SULAWESI SELATAN
+Buton,12.82,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Muna,11.66,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Konawe,11.46,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Kolaka,9.93,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Konawe Selatan,10.89,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Bombana,9.49,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Wakatobi,12.79,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Kolaka Utara,12.24,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Buton Utara,12.09,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Konawe Utara,11.31,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Kolaka Timur,12.44,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Konawe Kepulauan,13.76,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Muna Barat,12.71,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Buton Tengah,13.16,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Buton Selatan,12.6,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Kota Kendari,4.12,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Kota Baubau,6.35,2026,Kabupaten/Kota,SULAWESI TENGGARA
+Boalemo,14.95,2026,Kabupaten/Kota,GORONTALO
+Gorontalo,13.56,2026,Kabupaten/Kota,GORONTALO
+Pohuwato,13.35,2026,Kabupaten/Kota,GORONTALO
+Bone Bolango,12.87,2026,Kabupaten/Kota,GORONTALO
+Gorontalo Utara,15.41,2026,Kabupaten/Kota,GORONTALO
+Kota Gorontalo,4.69,2026,Kabupaten/Kota,GORONTALO
+Majene,13.27,2026,Kabupaten/Kota,SULAWESI BARAT
+Polewali Mandar,13.21,2026,Kabupaten/Kota,SULAWESI BARAT
+Mamasa,13.3,2026,Kabupaten/Kota,SULAWESI BARAT
+Mamuju,6.2,2026,Kabupaten/Kota,SULAWESI BARAT
+Mamuju Utara,5.25,2026,Kabupaten/Kota,SULAWESI BARAT
+Mamuju Tengah,7.28,2026,Kabupaten/Kota,SULAWESI BARAT
+Maluku Tenggara Barat,22.97,2026,Kabupaten/Kota,MALUKU
+Maluku Tenggara,20.35,2026,Kabupaten/Kota,MALUKU
+Maluku Tengah,16.19,2026,Kabupaten/Kota,MALUKU
+Buru,14.49,2026,Kabupaten/Kota,MALUKU
+Kepulauan Aru,22.82,2026,Kabupaten/Kota,MALUKU
+Seram Bagian Barat,21.27,2026,Kabupaten/Kota,MALUKU
+Seram Bagian Timur,20.58,2026,Kabupaten/Kota,MALUKU
+Maluku Barat Daya,27.49,2026,Kabupaten/Kota,MALUKU
+Buru Selatan,14.57,2026,Kabupaten/Kota,MALUKU
+Kota Ambon,4.12,2026,Kabupaten/Kota,MALUKU
+Kota Tual,18.74,2026,Kabupaten/Kota,MALUKU
+Halmahera Barat,7.59,2026,Kabupaten/Kota,MALUKU UTARA
+Halmahera Tengah,8.77,2026,Kabupaten/Kota,MALUKU UTARA
+Kepulauan Sula,7.33,2026,Kabupaten/Kota,MALUKU UTARA
+Halmahera Selatan,4.96,2026,Kabupaten/Kota,MALUKU UTARA
+Halmahera Utara,4.48,2026,Kabupaten/Kota,MALUKU UTARA
+Halmahera Timur,10.72,2026,Kabupaten/Kota,MALUKU UTARA
+Pulau Morotai,4.64,2026,Kabupaten/Kota,MALUKU UTARA
+Pulau Taliabu,6.78,2026,Kabupaten/Kota,MALUKU UTARA
+Kota Ternate,3.31,2026,Kabupaten/Kota,MALUKU UTARA
+Kota Tidore Kepulauan,6.23,2026,Kabupaten/Kota,MALUKU UTARA
+Fakfak,18.08,2026,Kabupaten/Kota,PAPUA BARAT
+Kaimana,13.35,2026,Kabupaten/Kota,PAPUA BARAT
+Teluk Wondama,25.64,2026,Kabupaten/Kota,PAPUA BARAT
+Teluk Bintuni,22.43,2026,Kabupaten/Kota,PAPUA BARAT
+Manokwari,15.31,2026,Kabupaten/Kota,PAPUA BARAT
+Manokwari Selatan,23.42,2026,Kabupaten/Kota,PAPUA BARAT
+Pegunungan Arfak,28.44,2026,Kabupaten/Kota,PAPUA BARAT
+Raja Ampat,15.51,2026,Kabupaten/Kota,PAPUA BARAT DAYA
+Sorong,23.1,2026,Kabupaten/Kota,PAPUA BARAT DAYA
+Sorong Selatan,17.4,2026,Kabupaten/Kota,PAPUA BARAT DAYA
+Maybrat,28.28,2026,Kabupaten/Kota,PAPUA BARAT DAYA
+Tambrauw,28.43,2026,Kabupaten/Kota,PAPUA BARAT DAYA
+Kota Sorong,11.85,2026,Kabupaten/Kota,PAPUA BARAT DAYA
+Jayapura,12.77,2026,Kabupaten/Kota,PAPUA
+Kepulauan Yapen,27.1,2026,Kabupaten/Kota,PAPUA
+Biak Numfor,24.22,2026,Kabupaten/Kota,PAPUA
+Sarmi,14.36,2026,Kabupaten/Kota,PAPUA
+Keerom,16.65,2026,Kabupaten/Kota,PAPUA
+Waropen,32.17,2026,Kabupaten/Kota,PAPUA
+Supiori,42.38,2026,Kabupaten/Kota,PAPUA
+Mamberamo Raya,34.28,2026,Kabupaten/Kota,PAPUA
+Kota Jayapura,11.36,2026,Kabupaten/Kota,PAPUA
+Merauke,10.63,2026,Kabupaten/Kota,PAPUA SELATAN
+Boven Digoel,19.67,2026,Kabupaten/Kota,PAPUA SELATAN
+Mappi,26.65,2026,Kabupaten/Kota,PAPUA SELATAN
+Asmat,27.48,2026,Kabupaten/Kota,PAPUA SELATAN
+Mimika,15.12,2026,Kabupaten/Kota,PAPUA TENGAH
+Dogiyai,29.02,2026,Kabupaten/Kota,PAPUA TENGAH
+Deiyai,37.16,2026,Kabupaten/Kota,PAPUA TENGAH
+Nabire,25.02,2026,Kabupaten/Kota,PAPUA TENGAH
+Paniai,37.51,2026,Kabupaten/Kota,PAPUA TENGAH
+Intan Jaya,43.74,2026,Kabupaten/Kota,PAPUA TENGAH
+Puncak,36.67,2026,Kabupaten/Kota,PAPUA TENGAH
+Puncak Jaya,39.15,2026,Kabupaten/Kota,PAPUA TENGAH
+Nduga,27.92,2026,Kabupaten/Kota,PAPUA PEGUNUNGAN
+Jayawijaya,26.29,2026,Kabupaten/Kota,PAPUA PEGUNUNGAN
+Lanny Jaya,28.32,2026,Kabupaten/Kota,PAPUA PEGUNUNGAN
+Tolikara,24.11,2026,Kabupaten/Kota,PAPUA PEGUNUNGAN
+Mamberamo Tengah,28.67,2026,Kabupaten/Kota,PAPUA PEGUNUNGAN
+Yalimo,24.39,2026,Kabupaten/Kota,PAPUA PEGUNUNGAN
+Yahukimo,25.84,2026,Kabupaten/Kota,PAPUA PEGUNUNGAN
+Pegunungan Bintang,24.43,2026,Kabupaten/Kota,PAPUA PEGUNUNGAN
